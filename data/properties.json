@@ -1,0 +1,56 @@
+[
+  {
+    "id": "prop_tanke_01",
+    "title": "Modern 2-Bedroom Flat (Direct Landlord)",
+    "location": "Tanke Oke-Odo, Ilorin",
+    "landlordName": "Alhaji Suleiman Abdullahi",
+    "landlordVerified": true,
+    "annualRentUsd": 650,
+    "depositUsd": 150,
+    "bedrooms": 2,
+    "features": [
+      "24/7 Borehole Water",
+      "Prepaid Meter",
+      "Fenced & Gated",
+      "Zero Agent Fee"
+    ],
+    "status": "RESERVED",
+    "lastPaymentSessionId": null
+  },
+  {
+    "id": "prop_gra_02",
+    "title": "Executive Self-Contained Studio",
+    "location": "GRA, Ilorin",
+    "landlordName": "Mrs. Funmilayo Adeyemi",
+    "landlordVerified": true,
+    "annualRentUsd": 450,
+    "depositUsd": 100,
+    "bedrooms": 1,
+    "features": [
+      "Solar Backup",
+      "Tiled Floor",
+      "Close to Main Road",
+      "Zero Agent Fee"
+    ],
+    "status": "RESERVED",
+    "lastPaymentSessionId": null
+  },
+  {
+    "id": "prop_basin_03",
+    "title": "Spacious 3-Bedroom Family Bungalow",
+    "location": "Basin Road, Ilorin",
+    "landlordName": "Engr. Tunde Bakare",
+    "landlordVerified": true,
+    "annualRentUsd": 950,
+    "depositUsd": 250,
+    "bedrooms": 3,
+    "features": [
+      "Dedicated Transformer",
+      "Parking for 3 Cars",
+      "POP Ceiling",
+      "Zero Agent Fee"
+    ],
+    "status": "AVAILABLE",
+    "lastPaymentSessionId": null
+  }
+]
