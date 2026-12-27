@@ -15,3 +15,14 @@ STRIPE_SECRET_KEY=sk_test_...
 STRIPE_WEBHOOK_SECRET=whsec_...
 GEMINI_API_KEY=...
 # Add any public or additional keys used by your app here
+
+## How to Test
+- **Live Demo:** https://directrent-ai.vercel.app
+- **Track:** AI Agents & Chatbots (DeepTech_Ready / Data Santa 2026)
+- **Try the AI Housing Concierge:**
+  1. Open the live URL above.
+  2. Enter a prompt such as:
+     - `"2 bedroom in Tanke"`
+     - `"Show me available homes under $1,000/yr"`
+  3. Verify that the concierge matches listings and notes current availability (`AVAILABLE` vs. `RESERVED`).
+- **Checkout & Webhooks (Test Mode):** Stripe Checkout runs in test mode and updates listing status via `/api/webhooks/stripe` when webhook signature verification is configured.
